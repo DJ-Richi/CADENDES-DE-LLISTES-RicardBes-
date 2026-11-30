@@ -1,7 +1,7 @@
 # Administració de Sistemes Informàtics en Xarxa
 # 
 # Autor: Ricard Bes Guimerà
-# Data: 04/11/2024
+# Data: 30/11/2026
 # Versió: 1
 #
 # Descripció: Demana una llista de paraules i crea una nova llista amb només les paraules que començen per vocal.
