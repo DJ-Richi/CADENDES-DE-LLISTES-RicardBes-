@@ -1,7 +1,7 @@
 # Administració de Sistemes Informàtics en Xarxa
 # 
 # Autor: Ricard Bes Guimerà
-# Data: 05/11/2024
+# Data: 30/11/2026
 # Versió: 1
 #
 # Descripció: Escriu una funció que sumi tots els nombres d'una llista.
