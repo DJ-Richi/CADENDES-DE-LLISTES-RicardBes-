@@ -1,7 +1,7 @@
 # Administració de Sistemes Informàtics en Xarxa
 # 
 # Autor: Ricard Bes Guimerà
-# Data: 04/11/2024
+# Data: 30/11/2026
 # Versió: 1
 #
 # Descripció: Crea un programa que divideixi una frase en paraules i les mostri una per una.
