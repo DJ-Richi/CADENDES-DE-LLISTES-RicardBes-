@@ -1,7 +1,7 @@
 # Administració de Sistemes Informàtics en Xarxa
 # 
 # Autor: Ricard Bes Guimerà
-# Data: 04/11/2024
+# Data: 30/11/2026
 # Versió: 1
 #
 # Descripció: Crea una llista amb 5 nombres i imprimeix el major i el menor.
